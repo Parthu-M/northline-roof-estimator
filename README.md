@@ -6,8 +6,8 @@ A production-shaped, configuration-driven estimator and owner panel for Northlin
 
 ## Live application
 
-- Public estimator: deployment link added during release
-- Owner panel: deployment link added during release
+- Public estimator: [northline-roof-estimator.vercel.app](https://northline-roof-estimator.vercel.app/)
+- Owner panel: [northline-roof-estimator.vercel.app/admin](https://northline-roof-estimator.vercel.app/admin)
 - Test login: `admin` / `roofing2026!`
 - Source: [github.com/Parthu-M/northline-roof-estimator](https://github.com/Parthu-M/northline-roof-estimator)
 
