@@ -1,5 +1,7 @@
 # Northline Roofing Estimator
 
+[![Quality checks](https://github.com/Parthu-M/northline-roof-estimator/actions/workflows/ci.yml/badge.svg)](https://github.com/Parthu-M/northline-roof-estimator/actions/workflows/ci.yml)
+
 A production-shaped, configuration-driven estimator and owner panel for Northline Roofing & Exteriors. Homeowners complete a mobile-first wizard and receive a server-calculated planning range; the owner can change public copy, questions, options, rates, and global modifiers without touching code or redeploying.
 
 ## Live application
