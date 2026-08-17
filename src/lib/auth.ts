@@ -22,5 +22,12 @@ export async function requireAdmin(request: NextRequest) {
 export function requestHasTrustedOrigin(request: NextRequest) {
   const origin = request.headers.get("origin");
   if (!origin) return process.env.NODE_ENV !== "production";
-  return origin === request.nextUrl.origin;
+  try {
+    const originUrl = new URL(origin);
+    const requestHost = request.headers.get("x-forwarded-host") ?? request.headers.get("host");
+    const requestProtocol = request.headers.get("x-forwarded-proto") ?? request.nextUrl.protocol.replace(":", "");
+    return originUrl.host === requestHost && originUrl.protocol === `${requestProtocol}:`;
+  } catch {
+    return false;
+  }
 }

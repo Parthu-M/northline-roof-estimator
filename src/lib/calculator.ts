@@ -31,8 +31,8 @@ export function validateAnswers(config: AppConfig, incoming: Record<string, unkn
     if (question.type === "number") {
       const number = typeof value === "number" ? value : Number(value);
       if (!Number.isFinite(number)) errors[question.key] = "Enter a valid number.";
-      else if (question.min !== undefined && number < question.min) errors[question.key] = `Enter at least ${question.min}.`;
-      else if (question.max !== undefined && number > question.max) errors[question.key] = `Enter no more than ${question.max}.`;
+      else if (question.min !== undefined && number < question.min) errors[question.key] = `Enter at least ${question.min.toLocaleString("en-US")}.`;
+      else if (question.max !== undefined && number > question.max) errors[question.key] = `Enter no more than ${question.max.toLocaleString("en-US")}.`;
       else answers[question.key] = number;
       continue;
     }
